@@ -71,4 +71,4 @@ jsonschema==4.20.0
 python-dateutil==2.8.2
 
 # Environment
-python-dotenv==1.0.0
+python-dotenv==1.2.4
